@@ -1,5 +1,11 @@
 # Creating from scratch
 
+https://golang.org/doc/code.html#Library
+
+go get github.com/mirkar/mygolang/hello
+
+go get github.com/golang/example/hello
+
 ## Installing GO
 
 First let's set GO development environment, and as an example I'm going to use zlp00150 server. Use Linux distribution **go1.9.4.linux-amd64.tar.gz**. Installaton directory `/opt/app/workload/local/go1.9.4`. Add to **.profile** the lines below:
