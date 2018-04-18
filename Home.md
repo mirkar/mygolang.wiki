@@ -25,6 +25,6 @@ However I want all my golang projects to be located inside /opt/app/workload/sta
 export GOPATH=/opt/app/workload/staff/dm0434/projects/go
 export PATH=$PATH:$(go env GOPATH)/bin
 ```
-So executing '. /opt/app/workload/staff/dm0434/goland' provides me with an exact environment I want.
+So executing `. /opt/app/workload/staff/dm0434/goland` provides me with an exact environment I want.
 
 # Getting from GitHub 
