@@ -47,3 +47,13 @@ hello, world
 [m93658@zlp00149 go]$ ls -a src/github.com/mirkar/mygolang/
 .  ..  .git  hello  README.md  stringutil
 ```
+
+
+The same approach works for the original sample itself 
+```
+[m93658@zlp00149 go]$ go get github.com/golang/example/hello
+[m93658@zlp00149 go]$ hello
+Hello, Go examples!
+[m93658@zlp00149 go]$ ls -a src/github.com/golang/example/
+.  ..  appengine-hello  .git  gotypes  hello  LICENSE  outyet  README.md  stringutil  template
+```
