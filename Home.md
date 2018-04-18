@@ -19,11 +19,12 @@ Leaving the things as is, will make GOPATH pointed to its default location that 
 [m93658@zlp00150 dm0434]$ go env GOPATH
 /home/m93658/go
 ```
-However I want all my golang projects to be located inside /opt/app/workload/staff/dm0434/projects/go, also I want any of my compiled programs could be easily launched by simply typing their names rather than via full paths.
+However I want all my golang projects to be located inside /opt/app/workload/staff/dm0434/projects/go, also I want any of my compiled programs could be easily launched by simply typing their names rather than via full paths. To do this I created a file golang to be sourced by shell:
 
 ```
 export GOPATH=/opt/app/workload/staff/dm0434/projects/go
 export PATH=$PATH:$(go env GOPATH)/bin
 ```
+So executing '. /opt/app/workload/staff/dm0434/goland' provides me with an exact environment I want.
 
 # Getting from GitHub 
