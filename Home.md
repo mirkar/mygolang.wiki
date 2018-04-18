@@ -19,4 +19,6 @@ Leaving the things as is, will make GOPATH pointed to its default location that 
 [m93658@zlp00150 dm0434]$ go env GOPATH
 /home/m93658/go
 ```
+However I want all my golang projects located in /opt/app/workload/staff/dm0434/projects/go, also I want any of my compiled programs could be easily launched by simply typing their names rather than via full paths.
+ 
 # Getting from GitHub 
