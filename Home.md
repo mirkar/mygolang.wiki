@@ -1,8 +1,6 @@
 # Creating from scratch
 
-https://golang.org/doc/code.html#Library
 
-go get github.com/mirkar/mygolang/hello
 
 go get github.com/golang/example/hello
 
@@ -27,4 +25,25 @@ export PATH=$PATH:$(go env GOPATH)/bin
 ```
 So executing `. /opt/app/workload/staff/dm0434/goland` provides me with an exact environment I want.
 
+My plan is to keep my projects on github, and the initial project I want to play with has a name mygolang, which is based on the sample from https://golang.org/doc/code.html
+
+To do this first I create github.com/mirkar/mygolang/hello inside my current GOPATH, create hello.go there and than run `git init` inside github.com/mirkar/mygolang. 
+
+Now create an empty mygolang repository on github and push the code there.
+
 # Getting from GitHub 
+After the repository is set, you can run `go get github.com/mirkar/mygolang/hello` on any server (with GO installed of course) ans as result the repository will be downloaded from github and the code automatically compiled:
+```
+[m93658@zlp00149 ~]$ go get github.com/mirkar/mygolang/hello
+[m93658@zlp00149 ~]$ cd $GOPATH
+[m93658@zlp00149 go]$ ls
+bin  pkg  src
+[m93658@zlp00149 go]$ ls bin
+hello
+[m93658@zlp00149 go]$ hello
+Hello, Go!
+dlrow ,olleh
+hello, world
+[m93658@zlp00149 go]$ ls -a src/github.com/mirkar/mygolang/
+.  ..  .git  hello  README.md  stringutil
+```
